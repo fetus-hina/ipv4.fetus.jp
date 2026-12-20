@@ -22,7 +22,16 @@ set('composer_options', implode(' ', [
     '--optimize-autoloader',
     '--prefer-dist',
 ]));
-set('git_tty', true);
+set('git_tty', function (): bool {
+    // Use TTY (for git progress output) only when available; non-interactive environments have no /dev/tty
+    $fh = @fopen('/dev/tty', 'r+');
+    if ($fh === false) {
+        return false;
+    }
+
+    fclose($fh);
+    return true;
+});
 add('shared_files', [
     'config/components/db/password.php',
     'config/components/web/request--cookie.php',
