@@ -13,6 +13,7 @@ namespace app\widgets;
 use Closure;
 use Yii;
 use app\assets\TooltipAsset;
+use app\helpers\TypeHelper;
 use yii\base\Widget;
 use yii\helpers\ArrayHelper;
 use yii\helpers\Html;
@@ -54,7 +55,7 @@ final class Tooltip extends Widget
         $tag = ArrayHelper::remove($options, 'tag');
         return Html::tag(
             is_string($tag) ? $tag : 'span',
-            Yii::$app->formatter->format($this->content, $this->format),
+            TypeHelper::shouldBeString(Yii::$app->formatter->format($this->content, $this->format)),
             ArrayHelper::merge(
                 $options,
                 [
