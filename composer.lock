@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "15353e2f8f9e9bd04406950582400ae7",
+    "content-hash": "3cab5446dab2be202afbdbb5cc9981ae",
     "packages": [
         {
             "name": "cebe/markdown",
@@ -184,16 +184,16 @@
         },
         {
             "name": "lipis/flag-icons",
-            "version": "v7.7.0",
+            "version": "v7.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/lipis/flag-icons.git",
-                "reference": "967f886c976fa549c7dd6aeda6842da0055a6926"
+                "reference": "0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/lipis/flag-icons/zipball/967f886c976fa549c7dd6aeda6842da0055a6926",
-                "reference": "967f886c976fa549c7dd6aeda6842da0055a6926",
+                "url": "https://api.github.com/repos/lipis/flag-icons/zipball/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499",
+                "reference": "0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499",
                 "shasum": ""
             },
             "type": "library",
@@ -219,10 +219,10 @@
             ],
             "support": {
                 "issues": "https://github.com/lipis/flag-icons/issues",
-                "source": "https://github.com/lipis/flag-icons/tree/v7.7.0"
+                "source": "https://github.com/lipis/flag-icons/tree/v7.9.0"
             },
-            "time": "2026-12-09T00:13:52+00:00",
-            "published-time": "2026-12-09T09:41:54+00:00"
+            "time": "2026-12-17T06:27:45+00:00",
+            "published-time": "2026-12-23T09:53:46+00:00"
         },
         {
             "name": "matomo/device-detector",
