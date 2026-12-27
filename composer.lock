@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "15353e2f8f9e9bd04406950582400ae7",
+    "content-hash": "3cab5446dab2be202afbdbb5cc9981ae",
     "packages": [
         {
             "name": "cebe/markdown",
@@ -184,16 +184,16 @@
         },
         {
             "name": "lipis/flag-icons",
-            "version": "v7.7.0",
+            "version": "v7.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/lipis/flag-icons.git",
-                "reference": "967f886c976fa549c7dd6aeda6842da0055a6926"
+                "reference": "0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/lipis/flag-icons/zipball/967f886c976fa549c7dd6aeda6842da0055a6926",
-                "reference": "967f886c976fa549c7dd6aeda6842da0055a6926",
+                "url": "https://api.github.com/repos/lipis/flag-icons/zipball/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499",
+                "reference": "0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499",
                 "shasum": ""
             },
             "type": "library",
@@ -219,10 +219,10 @@
             ],
             "support": {
                 "issues": "https://github.com/lipis/flag-icons/issues",
-                "source": "https://github.com/lipis/flag-icons/tree/v7.7.0"
+                "source": "https://github.com/lipis/flag-icons/tree/v7.9.0"
             },
-            "time": "2026-12-09T00:13:52+00:00",
-            "published-time": "2026-12-09T09:41:54+00:00"
+            "time": "2026-12-17T06:27:45+00:00",
+            "published-time": "2026-12-23T09:53:46+00:00"
         },
         {
             "name": "matomo/device-detector",
@@ -2264,16 +2264,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.8",
+            "version": "2.13.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3"
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
-                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/028e99fa327daac5d032c42c70d2f2c3eee69886",
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886",
                 "shasum": ""
             },
             "require": {
@@ -2363,7 +2363,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.8"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.9"
             },
             "funding": [
                 {
@@ -2379,8 +2379,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:17:28+00:00",
-            "published-time": "2026-12-15T23:18:08+00:00"
+            "time": "2026-12-26T16:05:29+00:00",
+            "published-time": "2026-12-26T16:06:01+00:00"
         },
         {
             "name": "jp3cki/coding-standard",
