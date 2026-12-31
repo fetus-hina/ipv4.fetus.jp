@@ -43,7 +43,7 @@
         "ergebnis/composer-normalize": "^2.59.0",
         "jp3cki/coding-standard": "^2.0.0",
         "mspirkov/yii2-phpstan": "^0.17.0",
-        "squizlabs/php_codesniffer": "^4.0.4",
+        "squizlabs/php_codesniffer": "^4.0.5",
         "symfony/browser-kit": "^6.4.53 || ^7.0.0 || ^8.0.0",
         "yiisoft/yii2-debug": "^2.1.29",
         "yiisoft/yii2-gii": "^2.3.0"
